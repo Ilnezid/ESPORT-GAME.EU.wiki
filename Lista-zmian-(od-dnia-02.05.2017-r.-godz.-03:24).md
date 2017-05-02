@@ -3,3 +3,4 @@
 - 03:29: Tymczasowe zdezaktywowanie powiadomień debugujących o ostatnio wysłanym requeście do silnika.
 - 03:30: Poprawa błędu związanego z wartością zwracaną przez obiekt Player dotyczącą tego, ile użytkownik może posiadać maksymalnie wiadomości w skrzynce odbiorczej oraz wysłać ich dziennie (wcześniej: 1.25, obecnie: 1).
 - 03:31: Całkowite usunięcie starego systemu rang.
+- 04:00: Zaimplementowanie poczty do nowego wyglądu gry, zmiana zawartości danych które zawiera kolumna poprzez usunięcie dwóch przycisków tj. "Pokaż" oraz "Usuń" a zastąpienie ich tzw. dropdown'owym przyciskiem który po kliknięciu zawiera dwa z treścią wspomnianą wcześniej. Jednocześnie tabela z wiadomościami zyskała dodatkowo jedną kolumnę tj. z typem wiadomości. Treść ta będzie podświetlana odpowiednio w zależności od jej typu. Funkcja w przygotowaniu.
