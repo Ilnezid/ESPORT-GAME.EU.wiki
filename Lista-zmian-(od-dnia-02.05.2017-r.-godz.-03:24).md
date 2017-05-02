@@ -7,3 +7,4 @@
 - 04:10: Ukończenie przycisków "Nowa wiadomość" (poprzednio "New") oraz "Opróżnij skrzynkę" (poprzednio "Opróżnij") tj. po ich kliknięciu funkcje dotyczące ich są wywoływane, nie jak uprzednio - brak reakcji. Jednocześnie usunięto zawartość kodu ze starego wyglądu jeśli chodzi o listę wiadomości.
 - 05:04: Wprowadzenie systemu tworzenia nowej wiadomości w nowym wyglądzie gry.
 - 05:15: Dodano sprawdzanie tego, czy wpisany nick w funkcji tworzenia wiadomości nie należy do nas. Jednocześnie dodano powiadomienia dotyczące w/w systemu w formie kilkusekundowych alertów.
+- 05:29: Alerty wspomniane wyżej zostały zastosowane także w funkcji wysłania wiadomości. Dodatkowo po poprawnym wysłaniu wiadomości w nowej wersji gry zostajemy przeniesieni na listę wiadomości i widzimy powiadomienie alertowe.
