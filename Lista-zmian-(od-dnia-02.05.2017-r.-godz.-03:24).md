@@ -9,3 +9,4 @@
 - 05:15: Dodano sprawdzanie tego, czy wpisany nick w funkcji tworzenia wiadomości nie należy do nas. Jednocześnie dodano powiadomienia dotyczące w/w systemu w formie kilkusekundowych alertów.
 - 05:29: Alerty wspomniane wyżej zostały zastosowane także w funkcji wysłania wiadomości. Dodatkowo po poprawnym wysłaniu wiadomości w nowej wersji gry zostajemy przeniesieni na listę wiadomości i widzimy powiadomienie alertowe.
 - 06:32: Po kliknięciu "Usuń wiadomość" przy w kolumnie zarządzania wiadomościami, dana wiadomość jest usuwana bez przeładowania okna zakładki. Opcja ta działa także na usuwanie wszystkich wiadomości. Stan liczby wiadomości w nagłówku tejże zakładki aktualizuje się. Dodatkowo funkcja ta zawiera alerty.
+- 07:26: Zrobiono podstawy funkcji dot. typu wiadomości (wiadomość, zaproszenie, ogłoszenie etc) a jednocześnie poprawiono system wykrywania tytułu wiadomości (typu jej). Rozpoczęto wdrażanie nowego wyglądu podglądu wiadomości + kilku zmian technicznych.
